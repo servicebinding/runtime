@@ -2,7 +2,7 @@ module github.com/servicebinding/runtime/hack/kapp
 
 go 1.27.4
 
-require carvel.dev/kapp v0.66.2
+require carvel.dev/kapp v0.66.3
 
 require (
 	carvel.dev/kapp-controller v0.60.9 // indirect
@@ -48,8 +48,8 @@ require (
 	github.com/spf13/pflag v1.0.10 // indirect
 	github.com/vito/go-interact v1.0.1 // indirect
 	github.com/x448/float16 v0.8.4 // indirect
-	go.opentelemetry.io/otel v1.45.0 // indirect
-	go.opentelemetry.io/otel/trace v1.45.0 // indirect
+	go.opentelemetry.io/otel v1.47.0 // indirect
+	go.opentelemetry.io/otel/trace v1.47.0 // indirect
 	go.yaml.in/yaml/v2 v2.4.4 // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
 	golang.org/x/net v0.61.0 // indirect
